@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Family Interest Application | VideoGameMissions.com</title>
+    <meta
+      name="description"
+      content="Complete the Video Game Missions interest application to share your student's goals and receive the right next step."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header page-header" aria-label="Primary">
+      <a class="brand" href="index.html" aria-label="VideoGameMissions.com home">
+        <img class="brand-mark" src="assets/vgm-logo.png" alt="" width="48" height="48">
+        <span>
+          <strong>VideoGameMissions.com</strong>
+          <small>by Video Game Ministries</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Site">
+        <a href="index.html#mission">Mission</a>
+        <a href="missionary.html">Become</a>
+        <a href="support.html">Support</a>
+        <a href="family-application.html">Apply</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="subpage-hero application-hero" aria-labelledby="application-title">
+        <div>
+          <p class="eyebrow">Interest application</p>
+          <h1 id="application-title">Video Game Missions interest application</h1>
+          <p class="hero-copy">
+            This short application helps us understand you, your student, your goals,
+            and where you are in the decision-making process.
+          </p>
+        </div>
+      </section>
+
+      <section class="section application-intro" aria-labelledby="application-intro-title">
+        <div>
+          <p class="eyebrow">Before you begin</p>
+          <h2 id="application-intro-title">Completing this form does not require enrollment or payment.</h2>
+        </div>
+        <div class="intro-panel">
+          <p>
+            Based on your answers, we will provide the most appropriate next step,
+            which may include enrollment information, additional program details,
+            or an opportunity to schedule a personal conversation.
+          </p>
+          <p class="form-time">Estimated completion time: 3-7 minutes.</p>
+        </div>
+      </section>
+
+      <section class="section form-section" aria-labelledby="family-form-title">
+        <div class="section-heading">
+          <p class="eyebrow">Start here</p>
+          <h2 id="family-form-title">Where are you and your student right now?</h2>
+        </div>
+
+        <form id="family-application-form" class="lead-form wide-form application-form" action="#" method="post">
+          <fieldset class="question-block">
+            <legend>Which statement best describes where you are right now? <span>Required</span></legend>
+            <div class="choice-list">
+              <label>
+                <input type="radio" name="family_status" value="ready" required>
+                <span>You are excited about the program and ready to take the next step.</span>
+              </label>
+              <label>
+                <input type="radio" name="family_status" value="more-info">
+                <span>You are interested, but need more information before deciding.</span>
+              </label>
+              <label>
+                <input type="radio" name="family_status" value="unsure">
+                <span>You are unsure whether the program is the right fit, but open to learning more.</span>
+              </label>
+              <label>
+                <input type="radio" name="family_status" value="not-fit">
+                <span>You have decided that the program is not the right fit at this time.</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <section class="branch-section" data-branch="ready" hidden>
+            <div class="branch-heading">
+              <p class="eyebrow">Ready for the next step</p>
+              <h3>That is exciting. These questions will help us prepare the appropriate enrollment information for you and your student.</h3>
+            </div>
+            <div class="form-grid">
+              <label>Your full name<input type="text" name="ready_parent_name" autocomplete="name" required></label>
+              <label>Your email address<input type="email" name="ready_parent_email" autocomplete="email" required></label>
+              <label>Your phone number<input type="tel" name="ready_parent_phone" autocomplete="tel" required></label>
+              <label>Your student's full name<input type="text" name="ready_student_name" required></label>
+              <label>Your student's current grade level<select name="ready_grade" required></select></label>
+              <label>Your student's age<input type="number" name="ready_student_age" min="1" max="25" required></label>
+            </div>
+            <fieldset class="question-block">
+              <legend>What type of school setting is your student currently enrolled in? <span>Required</span></legend>
+              <div class="compact-choice-list" data-options="school" data-name="ready_school" data-type="radio" data-required="true"></div>
+            </fieldset>
+            <fieldset class="question-block">
+              <legend>What interests your student most about Video Game Missions? <span>Required</span></legend>
+              <div class="compact-choice-list" data-options="interests" data-name="ready_interests" data-type="checkbox" data-required="true"></div>
+            </fieldset>
+            <label>What games does your student currently enjoy playing?<textarea name="ready_games" rows="4"></textarea></label>
+            <fieldset class="question-block">
+              <legend>Which gaming systems or devices does your student have access to? <span>Required</span></legend>
+              <div class="compact-choice-list" data-options="devices" data-name="ready_devices" data-type="checkbox" data-required="true"></div>
+            </fieldset>
+            <fieldset class="question-block">
+              <legend>Are you hoping to receive homeschool or academic credit for this program? <span>Required</span></legend>
+              <div class="compact-choice-list" data-options="credit" data-name="ready_credit" data-type="radio" data-required="true"></div>
+            </fieldset>
+            <fieldset class="question-block">
+              <legend>How do you anticipate paying for the program? <span>Required</span></legend>
+              <div class="compact-choice-list" data-options="payment" data-name="ready_payment" data-type="radio" data-required="true"></div>
+            </fieldset>
+            <label>Which scholarship or education funding program do you plan to use?<small>Leave blank if this does not apply to you.</small><input type="text" name="ready_funding_program"></label>
+            <label>Does your student have any learning, behavioral, accessibility, or technology needs that would help us serve your student well?<small>Please share only what you are comfortable sharing.</small><textarea name="ready_student_needs" rows="4"></textarea></label>
+            <label>What do you hope your student gains from participating in Video Game Missions?<textarea name="ready_student_goal" rows="4" required></textarea></label>
+            <label>Is there anything else we should know about you or your student before we contact you?<textarea name="ready_notes" rows="4"></textarea></label>
+            <fieldset class="question-block">
+              <legend>How would you prefer to receive your next steps? <span>Required</span></legend>
+              <div class="compact-choice-list" data-options="ready-next" data-name="ready_next_step" data-type="radio" data-required="true"></div>
+            </fieldset>
+          </section>
+
+          <section class="branch-section" data-branch="more-info" hidden>
+            <div class="branch-heading">
+              <p class="eyebrow">We need more information</p>
+              <h3>We would love to answer your questions and help you make a confident decision for your student.</h3>
+            </div>
+            <div class="form-grid">
+              <label>Your full name<input type="text" name="info_parent_name" autocomplete="name" required></label>
+              <label>Your email address<input type="email" name="info_parent_email" autocomplete="email" required></label>
+              <label>Your phone number<input type="tel" name="info_parent_phone" autocomplete="tel"></label>
+              <label>Your student's name<input type="text" name="info_student_name"></label>
+              <label>Your student's current grade level<select name="info_grade" required></select></label>
+            </div>
+            <fieldset class="question-block">
+              <legend>What additional information would be most helpful? <span>Required</span></legend>
+              <div class="compact-choice-list" data-options="info-needed" data-name="info_needed" data-type="checkbox" data-required="true"></div>
+            </fieldset>
+            <label>What specific questions would you like us to answer?<textarea name="info_questions" rows="4" required></textarea></label>
+            <fieldset class="question-block">
+              <legend>What is your biggest hesitation about moving forward?</legend>
+              <div class="compact-choice-list" data-options="hesitations" data-name="info_hesitation" data-type="radio"></div>
+            </fieldset>
+            <fieldset class="question-block">
+              <legend>How would you prefer us to provide the additional information? <span>Required</span></legend>
+              <div class="compact-choice-list" data-options="info-delivery" data-name="info_delivery" data-type="radio" data-required="true"></div>
+            </fieldset>
+            <fieldset class="question-block">
+              <legend>When are you generally available for a conversation?</legend>
+              <div class="compact-choice-list" data-options="availability" data-name="info_availability" data-type="checkbox"></div>
+            </fieldset>
+            <label>Please share any specific days or times that usually work well for you.<textarea name="info_best_times" rows="3"></textarea></label>
+          </section>
+
+          <section class="branch-section" data-branch="unsure" hidden>
+            <div class="branch-heading">
+              <p class="eyebrow">Unsure about the fit</p>
+              <h3>Thank you for being honest. We would love to understand your concerns for you and your student.</h3>
+            </div>
+            <div class="form-grid">
+              <label>Your full name<input type="text" name="unsure_parent_name" autocomplete="name" required></label>
+              <label>Your email address<input type="email" name="unsure_parent_email" autocomplete="email" required></label>
+              <label>Your student's current grade level<select name="unsure_grade" required></select></label>
+            </div>
+            <fieldset class="question-block">
+              <legend>What makes you unsure whether Video Game Missions is the right fit? <span>Required</span></legend>
+              <div class="compact-choice-list" data-options="fit-concerns" data-name="unsure_concerns" data-type="checkbox" data-required="true"></div>
+            </fieldset>
+            <label>What would need to be true for you to feel confident moving forward?<textarea name="unsure_confidence" rows="4" required></textarea></label>
+            <label>Was there anything you heard during the information meeting that interested or encouraged you?<textarea name="unsure_encouraged" rows="4"></textarea></label>
+            <fieldset class="question-block">
+              <legend>Which next step would be most helpful? <span>Required</span></legend>
+              <div class="compact-choice-list" data-options="unsure-next" data-name="unsure_next_step" data-type="radio" data-required="true"></div>
+            </fieldset>
+            <fieldset class="question-block">
+              <legend>Would you be open to a brief conversation about your concerns? <span>Required</span></legend>
+              <div class="compact-choice-list" data-options="conversation" data-name="unsure_conversation" data-type="radio" data-required="true"></div>
+            </fieldset>
+            <label>Please share any specific days or times that usually work well for you.<textarea name="unsure_best_times" rows="3"></textarea></label>
+          </section>
+
+          <section class="branch-section" data-branch="not-fit" hidden>
+            <div class="branch-heading">
+              <p class="eyebrow">Not the right fit</p>
+              <h3>Your feedback is valuable and will help us improve the program and communicate more clearly.</h3>
+            </div>
+            <fieldset class="question-block">
+              <legend>What is the primary reason Video Game Missions is not the right fit for you or your student at this time?</legend>
+              <div class="compact-choice-list" data-options="not-fit-reasons" data-name="not_fit_reason" data-type="radio"></div>
+            </fieldset>
+            <label>Is there anything you wish had been explained differently or more clearly?<textarea name="not_fit_clarity" rows="4"></textarea></label>
+            <fieldset class="question-block">
+              <legend>Would you like us to contact you if the program changes or a future opportunity becomes available? <span>Required</span></legend>
+              <div class="compact-choice-list" data-options="future-contact" data-name="future_contact" data-type="radio" data-required="true"></div>
+            </fieldset>
+            <label data-future-email hidden>Email address<input type="email" name="future_email"></label>
+          </section>
+
+          <section id="final-details" class="branch-section final-details" hidden>
+            <div class="branch-heading">
+              <p class="eyebrow">Final details</p>
+              <h3>A few last details help us follow up with better context.</h3>
+            </div>
+            <fieldset class="question-block">
+              <legend>How did you first hear about Video Game Missions?</legend>
+              <div class="compact-choice-list" data-options="heard-about" data-name="heard_about" data-type="radio"></div>
+            </fieldset>
+            <label>Who referred you to Video Game Missions?<input type="text" name="referrer"></label>
+            <label>Is there anything else you would like to share or ask?<textarea name="final_notes" rows="4"></textarea></label>
+          </section>
+
+          <div class="form-actions">
+            <button class="button button-primary" type="submit">Submit Application</button>
+          </div>
+        </form>
+
+        <div id="confirmation-message" class="confirmation-message" role="status" hidden>
+          <p class="eyebrow">Application received</p>
+          <h3>Thank you for completing the Video Game Missions interest application.</h3>
+          <p>
+            Your responses have been received. We will review your information and follow up with
+            the next appropriate step, which may include enrollment information, answers to your
+            questions, additional program resources, or an invitation to schedule a brief conversation.
+          </p>
+        </div>
+
+        <div id="submission-error" class="confirmation-message submission-error" role="alert" hidden>
+          <p class="eyebrow">Submission issue</p>
+          <h3>We could not submit the application yet.</h3>
+          <p>Please try again in a moment, or contact Video Game Missions directly.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>VideoGameMissions.com</p>
+      <a href="https://videogameministries.com">videogameministries.com</a>
+    </footer>
+
+    <script>
+      const submissionEndpoint = "https://script.google.com/macros/s/AKfycbxx_bwUPVgVbeEwJavIBk9S1HYpsPwvQv8PrBN-GjVB9EUq_Ui1eE0Wcw93txdZKxz6/exec";
+      const optionSets = {
+        grades: ["6th grade", "7th grade", "8th grade", "9th grade", "10th grade", "11th grade", "12th grade", "Other"],
+        school: ["Homeschool", "Private school", "Public school", "Charter school", "Online school", "Other"],
+        interests: ["Learning more about the Bible", "Growing in their relationship with Jesus", "Connecting with other students", "Playing video games in a positive environment", "Learning about missions and ministry", "Developing leadership skills", "Receiving homeschool or academic credit", "Building communication and teamwork skills", "Other"],
+        devices: ["Windows computer", "Mac computer", "Xbox", "PlayStation", "Nintendo Switch", "Mobile device", "Tablet", "Other", "You are unsure whether your current device will work"],
+        credit: ["Yes", "No", "Maybe", "I need more information about the credit option"],
+        payment: ["Paying directly", "Using a homeschool scholarship or education savings account", "A combination of scholarship funds and personal payment", "I am not sure yet", "I need financial assistance information"],
+        "ready-next": ["Send me enrollment information by email", "I would like to schedule a brief conversation first", "Either option is fine"],
+        "info-needed": ["Program schedule", "Tuition and payment options", "Scholarship eligibility", "Homeschool or academic credit", "Curriculum and course content", "Bible and discipleship content", "Gaming activities", "Technology requirements", "Online safety and student supervision", "Your student's expectations", "Your expectations", "Instructor qualifications", "Enrollment process", "Refund or cancellation policies", "Other"],
+        hesitations: ["Cost", "Schedule", "Technology requirements", "Academic value", "Spiritual or theological fit", "Online safety", "Amount of gaming involved", "Your student's interest level", "Your student's maturity or readiness", "The program is new", "You need to discuss it with another decision-maker", "You are still comparing other options", "Other"],
+        "info-delivery": ["Send me information by email", "Schedule a brief phone call", "Schedule a Zoom conversation", "Either email or a conversation is fine"],
+        availability: ["Weekday mornings", "Weekday afternoons", "Weekday evenings", "Saturday mornings", "Saturday afternoons", "My availability varies"],
+        "fit-concerns": ["You are unsure about the educational value", "You are unsure about the amount of gaming", "You have concerns about online safety", "You are unsure about the Bible or discipleship approach", "You are unsure whether your student would participate", "You are unsure whether your student is mature enough", "The schedule may not work", "The cost may not work for you", "You are unsure whether you have the necessary technology", "You are unsure whether the program qualifies for academic credit", "You are unsure whether scholarship funds can be used", "You do not yet understand what students will actually do", "The program feels too new or unproven", "Other"],
+        "unsure-next": ["A personal conversation with Jared", "More detailed written information", "A sample lesson or curriculum overview", "A student-focused video or meeting", "Testimonials or stories from other families", "More information about tuition or scholarships", "More information about homeschool credit", "Time to think without additional follow-up", "Other"],
+        conversation: ["Yes, I would like to schedule a phone call", "Yes, I would like to schedule a Zoom conversation", "Maybe, please email me first", "No, please send information by email only", "No follow-up is needed at this time"],
+        "not-fit-reasons": ["Cost", "Schedule", "Technology requirements", "Academic needs", "Spiritual or theological fit", "Online format", "Safety concerns", "Too much gaming", "Not enough gaming", "Your student is not interested", "Your student is not ready", "You chose another program", "You were only gathering information", "The program was different from what you expected", "Other"],
+        "future-contact": ["Yes, keep me informed about future opportunities", "Maybe, contact me only about major updates", "No, please do not send additional program follow-up"],
+        "heard-about": ["Friend or family member", "Church or ministry", "Homeschool group or co-op", "School", "Conference or event", "Facebook", "Instagram", "YouTube", "Google search", "Video Game Ministries", "Jared Stewart", "Other"]
+      };
+
+      const form = document.querySelector("#family-application-form");
+      const finalDetails = document.querySelector("#final-details");
+      const confirmation = document.querySelector("#confirmation-message");
+      const submissionError = document.querySelector("#submission-error");
+      const submitButton = form.querySelector("button[type='submit']");
+      const futureEmail = document.querySelector("[data-future-email]");
+
+      document.querySelectorAll("select[name$='_grade']").forEach((select) => {
+        select.innerHTML = '<option value="">Choose grade level</option>' + optionSets.grades
+          .map((choice) => `<option value="${choice}">${choice}</option>`)
+          .join("");
+      });
+
+      document.querySelectorAll("[data-options]").forEach((container) => {
+        const choices = optionSets[container.dataset.options];
+        const type = container.dataset.type;
+        const name = container.dataset.name;
+        const required = container.dataset.required === "true";
+        container.innerHTML = choices.map((choice, index) => `
+          <label>
+            <input type="${type}" name="${name}" value="${choice}" ${required && type === "radio" && index === 0 ? "required" : ""}>
+            <span>${choice}</span>
+          </label>
+        `).join("");
+      });
+
+      function setBranchRequirements(section, enabled) {
+        section.querySelectorAll("input, select, textarea").forEach((field) => {
+          if (enabled) {
+            if (field.dataset.wasRequired === "true") {
+              field.required = true;
+            }
+            field.disabled = false;
+          } else {
+            field.dataset.wasRequired = field.required ? "true" : field.dataset.wasRequired || "false";
+            field.required = false;
+            field.disabled = true;
+          }
+        });
+      }
+
+      function showBranch(branchName) {
+        document.querySelectorAll(".branch-section[data-branch]").forEach((section) => {
+          const isActive = section.dataset.branch === branchName;
+          section.hidden = !isActive;
+          setBranchRequirements(section, isActive);
+        });
+
+        const needsFinalDetails = branchName && branchName !== "not-fit";
+        finalDetails.hidden = !needsFinalDetails;
+        setBranchRequirements(finalDetails, needsFinalDetails);
+      }
+
+      document.querySelectorAll(".branch-section").forEach((section) => {
+        if (section.hidden) {
+          setBranchRequirements(section, false);
+        }
+      });
+
+      document.querySelectorAll("input[name='family_status']").forEach((input) => {
+        input.addEventListener("change", () => {
+          showBranch(input.value);
+        });
+      });
+
+      document.querySelectorAll(".compact-choice-list[data-type='checkbox'][data-required='true']").forEach((group) => {
+        group.addEventListener("change", () => {
+          group.querySelectorAll("input").forEach((input) => input.setCustomValidity(""));
+        });
+      });
+
+      document.querySelectorAll("input[name='future_contact']").forEach((input) => {
+        input.addEventListener("change", () => {
+          const needsEmail = input.value !== "No, please do not send additional program follow-up";
+          futureEmail.hidden = !needsEmail;
+          futureEmail.querySelector("input").required = needsEmail;
+        });
+      });
+      setBranchRequirements(futureEmail, false);
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        submissionError.hidden = true;
+        document.querySelectorAll(".compact-choice-list[data-type='checkbox'][data-required='true']").forEach((group) => {
+          const inputs = [...group.querySelectorAll("input:not(:disabled)")];
+          const hasCheckedInput = inputs.some((input) => input.checked);
+          inputs.forEach((input) => input.setCustomValidity(""));
+          if (inputs.length && !hasCheckedInput) {
+            inputs[0].setCustomValidity("Please choose at least one option.");
+          }
+        });
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return;
+        }
+
+        if (!submissionEndpoint.startsWith("https://script.google.com/")) {
+          submissionError.querySelector("p:last-child").textContent = "The Google Sheets connection has not been added to this page yet.";
+          submissionError.hidden = false;
+          submissionError.scrollIntoView({ behavior: "smooth", block: "start" });
+          return;
+        }
+
+        submitButton.disabled = true;
+        submitButton.textContent = "Submitting...";
+
+        try {
+          await fetch(submissionEndpoint, {
+            method: "POST",
+            mode: "no-cors",
+            body: new FormData(form)
+          });
+        } catch (error) {
+          submitButton.disabled = false;
+          submitButton.textContent = "Submit Application";
+          submissionError.querySelector("p:last-child").textContent = "Please try again in a moment, or contact Video Game Missions directly.";
+          submissionError.hidden = false;
+          submissionError.scrollIntoView({ behavior: "smooth", block: "start" });
+          return;
+        }
+
+        form.hidden = true;
+        confirmation.hidden = false;
+        confirmation.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    </script>
+  </body>
+</html>

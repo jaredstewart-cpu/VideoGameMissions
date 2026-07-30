@@ -510,6 +510,15 @@ h1 span {
     var(--bg);
 }
 
+.application-hero {
+  background:
+    linear-gradient(90deg, rgba(3, 5, 16, 0.98), rgba(3, 5, 16, 0.76)),
+    radial-gradient(circle at 78% 24%, rgba(250, 50, 190, 0.22), transparent 30%),
+    radial-gradient(circle at 16% 82%, rgba(93, 124, 255, 0.16), transparent 28%),
+    url("assets/vgmissions-hero.png") right center / min(50vw, 620px) auto no-repeat,
+    var(--bg);
+}
+
 .subpage-hero > div {
   max-width: 860px;
 }
@@ -609,6 +618,153 @@ h1 span {
   gap: 14px;
 }
 
+.application-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(280px, 0.7fr);
+  gap: clamp(28px, 6vw, 82px);
+  align-items: start;
+  background: var(--bg);
+}
+
+.application-intro h2 {
+  max-width: 760px;
+  margin: 0;
+  font-size: clamp(2.1rem, 4.6vw, 4.4rem);
+  line-height: 1;
+}
+
+.form-time {
+  margin: 18px 0 0;
+  color: var(--white);
+  font-weight: 800;
+}
+
+.application-form {
+  gap: 24px;
+}
+
+.question-block {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: clamp(18px, 3vw, 24px);
+  background: rgba(3, 5, 16, 0.42);
+}
+
+.question-block legend {
+  padding: 0 8px;
+  color: var(--white);
+  font-family: Manrope, sans-serif;
+  font-size: clamp(1.05rem, 2vw, 1.28rem);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.question-block legend span,
+.lead-form small {
+  color: var(--soft);
+  font-family: Heebo, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.choice-list,
+.compact-choice-list {
+  display: grid;
+  gap: 10px;
+}
+
+.compact-choice-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.choice-list label,
+.compact-choice-list label {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 10px;
+  min-height: 48px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  padding: 12px 14px;
+  background: rgba(255, 255, 255, 0.045);
+  color: var(--text);
+  font-size: 0.96rem;
+  font-weight: 600;
+}
+
+.choice-list input,
+.compact-choice-list input {
+  width: 18px;
+  height: 18px;
+  margin-top: 4px;
+  accent-color: var(--pink);
+}
+
+.branch-section {
+  display: grid;
+  gap: 18px;
+  border-top: 1px solid var(--line);
+  padding-top: 28px;
+}
+
+.branch-section[hidden],
+.confirmation-message[hidden],
+.lead-form[hidden],
+.lead-form [hidden] {
+  display: none;
+}
+
+.branch-heading {
+  max-width: 780px;
+}
+
+.branch-heading h3,
+.confirmation-message h3 {
+  margin: 0;
+  color: var(--white);
+  font-family: Manrope, sans-serif;
+  font-size: clamp(1.5rem, 3vw, 2.4rem);
+  line-height: 1.08;
+}
+
+.final-details {
+  border-color: rgba(250, 50, 190, 0.28);
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.confirmation-message {
+  max-width: 920px;
+  border: 1px solid rgba(250, 50, 190, 0.38);
+  border-radius: 8px;
+  background: rgba(250, 50, 190, 0.08);
+  padding: clamp(24px, 4vw, 36px);
+  box-shadow: var(--shadow);
+}
+
+.confirmation-message p:last-child {
+  margin-bottom: 0;
+}
+
+.submission-error {
+  border-color: rgba(255, 255, 255, 0.34);
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.lead-form button:disabled {
+  opacity: 0.68;
+  cursor: wait;
+  transform: none;
+}
+
 .site-footer {
   display: flex;
   justify-content: space-between;
@@ -687,7 +843,8 @@ h1 span {
   .section-intro,
   .start,
   .process-layout,
-  .support-options {
+  .support-options,
+  .application-intro {
     grid-template-columns: 1fr;
   }
 
@@ -720,6 +877,10 @@ h1 span {
   }
 
   .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .compact-choice-list {
     grid-template-columns: 1fr;
   }
 }
